@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Acompanhamento com Tirzepatida",
-  "updatedAt": "23/11/2026",
+  "updatedAt": "09/12/2026",
   "profile": {
     "name": "Petrônio Vieira",
     "birthDate": "17/03/1984",
@@ -289,6 +289,13 @@
       "time": "09:15",
       "dose": "8 UI",
       "location": "Parte inferior do abdômen"
+    },
+    {
+      "number": 19,
+      "date": "01/12/2026",
+      "time": "22:00",
+      "dose": "8 UI",
+      "location": "Lado esquerdo do abdômen"
     }
   ],
   "weeks": [
@@ -747,8 +754,8 @@
     },
     {
       "title": "Semana 18",
-      "period": "Iniciada em 23/11",
-      "current": true,
+      "period": "23/11 a 30/11",
+      "current": false,
       "weight": "91,55 → aguardando nova pesagem",
       "result": "aguardando nova pesagem",
       "application": "23/11/2026 às 09:15",
@@ -769,6 +776,32 @@
         "Peso: 91,55 → aguardando nova pesagem",
         "Resultado: aguardando nova pesagem",
         "Aplicação: 23/11/2026 às 09:15"
+      ]
+    },
+    {
+      "title": "Semana 19",
+      "period": "01/12 a 07/12",
+      "current": false,
+      "weight": "91,55 → aguardando nova pesagem",
+      "result": "aguardando nova pesagem",
+      "application": "01/12/2026 às 22:00",
+      "hunger": "",
+      "effects": "",
+      "observation": "",
+      "additional": "",
+      "generatedFields": {
+        "weight": "91,55 → aguardando nova pesagem",
+        "result": "aguardando nova pesagem",
+        "application": "01/12/2026 às 22:00",
+        "hunger": "",
+        "effects": "",
+        "observation": ""
+      },
+      "manualFields": {},
+      "lines": [
+        "Peso: 91,55 → aguardando nova pesagem",
+        "Resultado: aguardando nova pesagem",
+        "Aplicação: 01/12/2026 às 22:00"
       ]
     }
   ],
@@ -1135,7 +1168,7 @@
     "Suco",
     "Pepino"
   ],
-  "generalObservation": "Até 23/11/2026, o tratamento apresenta perda de peso consistente, forte controle do apetite e melhor tolerância após a segunda aplicação.",
+  "generalObservation": "Até 09/12/2026, o tratamento apresenta perda de peso consistente, forte controle do apetite e melhor tolerância após a segunda aplicação.",
   "medicalNotice": "Este site organiza os registros informados e não substitui acompanhamento médico.",
   "visibility": {
     "header": true,
